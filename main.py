@@ -12,8 +12,8 @@ from utils import BASE_DIR, parse_price_value
 
 # OLX only: its search URL doesn't filter by price (see main()). Vinted's
 # search URL carries its own price filter.
-MIN_PRICE = 1500
-MAX_PRICE = 1900
+MIN_PRICE = 10
+MAX_PRICE = 19000
 EXCLUDED_TITLE_KEYWORDS = ["portal"]
 
 SCRAPERS = {
