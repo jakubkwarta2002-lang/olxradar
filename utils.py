@@ -48,7 +48,7 @@ def _translate_mymemory(text: str, source_lang: str, target_lang: str) -> str:
     return data["responseData"]["translatedText"]
 
 
-def translate_text(text: str, source_lang: str = "auto", target_lang: str = "ru") -> str:
+def translate_text(text: str, source_lang: str = "auto", target_lang: str = "pl") -> str:
     """
     Translates text without an API key. Google's free endpoint rate-limits
     (HTTP 429), especially on the shared IPs of CI runners, so several
